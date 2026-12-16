@@ -1,10 +1,10 @@
-import {
+import type {
   AppSettings,
   BirdSkinId,
   BirdTrailId,
   DifficultyId,
   PlayerProfile,
-} from './types';
+} from './types.ts';
 
 const KEYS = {
   PROFILE: 'vsm_face_flyer_profile_v2',

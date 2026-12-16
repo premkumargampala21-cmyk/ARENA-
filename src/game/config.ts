@@ -1,4 +1,4 @@
-import {
+import type {
   AchievementDef,
   DifficultyConfig,
   DifficultyId,
@@ -6,7 +6,7 @@ import {
   GameModeId,
   QuizQuestion,
   SagaLevelConfig,
-} from './types';
+} from './types.ts';
 
 export const DEFAULT_SKYFACE_LOGO_URL =
   '/src/assets/images/skyface_saga_logo_1797047578999.jpg';

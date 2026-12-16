@@ -5,8 +5,8 @@ import {
   DIALOGUE_STYLE_ORDER,
   getCandidatesForEvent,
   getDialoguesForStyle,
-} from './dialogueCatalog';
-import { GameVoiceEvent } from './types';
+} from './dialogueCatalog.ts';
+import type { GameVoiceEvent } from './types.ts';
 import {
   DEFAULT_VOICE_PREFERENCES,
   VOICE_PACK_META,
@@ -26,8 +26,8 @@ import {
   sanitizeVoicePreferences,
   selectDialogueForEvent,
   wrapPcm16AsWav,
-} from './voiceRules';
-import { resolveSafeVoiceAssetPath } from '../server/voiceAssets';
+} from './voiceRules.ts';
+import { resolveSafeVoiceAssetPath } from '../server/voiceAssets.ts';
 
 const REQUIRED_EVENTS: GameVoiceEvent[] = [
   'game_start',

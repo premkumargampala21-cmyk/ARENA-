@@ -1,4 +1,4 @@
-import { AppSettings } from './types';
+import type { AppSettings } from './types.ts';
 
 /**
  * Peaceful Ambient Sky & Gentle SFX Engine

@@ -8,7 +8,6 @@ import {
   Disc3,
   Gift,
   Globe2,
-  LayoutGrid,
   Magnet,
   Map,
   Mic,
@@ -18,8 +17,6 @@ import {
   Shield,
   ShieldAlert,
   ShoppingBag,
-  Sparkles,
-  Star,
   Swords,
   Trophy,
   User,
@@ -44,7 +41,6 @@ import {
 } from '../game/types';
 import { DIALOGUE_STYLE_META } from '../voice/dialogueCatalog';
 import { VoicePreferences, VoicePreloadState } from '../voice/types';
-import { VOICE_PACK_META } from '../voice/voiceRules';
 import { CoinBalanceBadge } from './ShopAndTasksScreens';
 import { PilotAvatar, VsmCollegeLogo, VsmTitleLockup } from './VsmBrandMark';
 

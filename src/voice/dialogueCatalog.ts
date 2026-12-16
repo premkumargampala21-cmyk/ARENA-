@@ -1,9 +1,9 @@
-import {
+import type {
   CinematicDialogueLine,
   DialogueStyleId,
   DialogueStyleMeta,
   GameVoiceEvent,
-} from './types';
+} from './types.ts';
 
 export const DIALOGUE_STYLE_ORDER: DialogueStyleId[] = [
   'mass_hero',

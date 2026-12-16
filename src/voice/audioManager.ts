@@ -1,9 +1,9 @@
-import { audioEngine } from '../game/audio';
+import { audioEngine } from '../game/audio.ts';
 import {
   getCandidatesForEvent,
   getDialogueLineById,
-} from './dialogueCatalog';
-import {
+} from './dialogueCatalog.ts';
+import type {
   ActiveVoiceSubtitle,
   CinematicDialogueLine,
   GameVoiceEvent,
@@ -11,11 +11,10 @@ import {
   VoicePackId,
   VoicePreferences,
   VoicePreloadState,
-} from './types';
+} from './types.ts';
 import {
   DEFAULT_VOICE_PREFERENCES,
   EVENT_POLICIES,
-  SchedulerSnapshot,
   VOICE_PACK_META,
   VOICE_SPEED_DEFAULT,
   buildVoiceCacheKey,
@@ -30,7 +29,8 @@ import {
   sanitizeVoicePreferences,
   selectDialogueForEvent,
   wrapPcm16AsWav,
-} from './voiceRules';
+} from './voiceRules.ts';
+import type { SchedulerSnapshot } from './voiceRules.ts';
 
 const MAX_MEMORY_CLIPS = 72;
 const PCM_SAMPLE_RATE = 24000;

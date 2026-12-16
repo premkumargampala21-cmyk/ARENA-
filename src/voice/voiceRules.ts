@@ -3,8 +3,8 @@ import {
   DIALOGUE_STYLE_META,
   DIALOGUE_STYLE_ORDER,
   getCandidatesForEvent,
-} from './dialogueCatalog';
-import {
+} from './dialogueCatalog.ts';
+import type {
   CinematicDialogueLine,
   DialogueStyleId,
   EventSchedulePolicy,
@@ -15,7 +15,7 @@ import {
   VoicePackId,
   VoicePackMeta,
   VoicePreferences,
-} from './types';
+} from './types.ts';
 
 export const VOICE_SPEED_MIN = 0.75;
 export const VOICE_SPEED_MAX = 1.1;

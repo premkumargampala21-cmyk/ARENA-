@@ -264,7 +264,6 @@ export function subscribeGlobalLeaderboard(
  * Fetch global admin-managed FREE LOOMS branding config once on boot.
  */
 export async function fetchSiteBranding(): Promise<SiteBrandingConfig | null> {
-  const path = 'siteConfig/branding';
   try {
     const snap = await getDoc(doc(db, 'siteConfig', 'branding'));
     if (!snap.exists()) return null;

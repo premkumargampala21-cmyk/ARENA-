@@ -1,6 +1,6 @@
-import { cinematicVoiceEngine } from '../voice/voiceEngine';
-import { GameVoiceEvent } from '../voice/types';
-import { TeluguRoastEvent } from './types';
+import { cinematicVoiceEngine } from '../voice/voiceEngine.ts';
+import type { GameVoiceEvent } from '../voice/types.ts';
+import type { TeluguRoastEvent } from './types.ts';
 
 export type RoastCategory =
   | 'early_crash'

@@ -5,7 +5,7 @@ import {
   SAGA_LEVELS,
   getSagaLevelConfig,
   getSagaWorldMeta,
-} from './config';
+} from './config.ts';
 import {
   applyFlapImpulse,
   checkWorldCollision,
@@ -23,13 +23,13 @@ import {
   stepObstacles,
   stepTimeScale,
   validateNickname,
-} from './rules';
+} from './rules.ts';
 import {
   sanitizeHttpsUrl,
   sanitizeSafeImageSrc,
   sanitizeTextInput,
-} from './sanitize';
-import { validateRunPlausibility } from './scoreValidator';
+} from './sanitize.ts';
+import { validateRunPlausibility } from './scoreValidator.ts';
 import {
   BIRD_SKINS,
   BIRD_TRAILS,
@@ -39,12 +39,12 @@ import {
   getClaimableTaskCount,
   purchaseOrEquipSkin,
   purchaseOrEquipTrail,
-} from './shop';
+} from './shop.ts';
 import {
   aggregateWorldPresence,
   buildRandomWorldChallenge,
   evaluateWorldChallengeOutcome,
-} from './worldChallenge';
+} from './worldChallenge.ts';
 import {
   DAILY_STREAK_REWARDS,
   MILESTONE_CHESTS,
@@ -58,15 +58,15 @@ import {
   getPilotRankInfo,
   getSpinAvailability,
   pickSpinSlice,
-} from './rewards';
-import {
+} from './rewards.ts';
+import type {
   ActionDrone,
   BirdState,
   GlobalLeaderboardEntry,
   PipeObstacle,
   PlasmaBolt,
   PlayerProfile,
-} from './types';
+} from './types.ts';
 
 function makeBird(overrides: Partial<BirdState> = {}): BirdState {
   return {

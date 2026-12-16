@@ -1,5 +1,5 @@
-import { getTotalSagaStars } from './rules';
-import { BoosterId, BoosterInventory, PlayerProfile } from './types';
+import { getTotalSagaStars } from './rules.ts';
+import type { BoosterId, BoosterInventory, PlayerProfile } from './types.ts';
 
 export const SPIN_COOLDOWN_MS = 24 * 60 * 60 * 1000;
 

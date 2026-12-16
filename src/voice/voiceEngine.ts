@@ -6,4 +6,4 @@ export {
   loadPlayerVoicePreferences,
   savePlayerVoicePreferences,
   type VoicePreviewResult,
-} from './audioManager';
+} from './audioManager.ts';

@@ -1,4 +1,4 @@
-import { GameModeId, GlobalLeaderboardEntry, WorldChallengeMatch, WorldOnlinePlayer, WorldPresenceSnapshot } from './types';
+import type { GameModeId, GlobalLeaderboardEntry, WorldChallengeMatch, WorldOnlinePlayer, WorldPresenceSnapshot } from './types.ts';
 
 export interface CountryInfo {
   code: string;

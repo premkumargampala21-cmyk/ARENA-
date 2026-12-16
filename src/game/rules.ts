@@ -3,8 +3,8 @@ import {
   DIFFICULTY_CONFIGS,
   DIFFICULTY_ORDER,
   getSagaLevelConfig,
-} from './config';
-import {
+} from './config.ts';
+import type {
   ActionDrone,
   BirdState,
   DifficultyConfig,
@@ -17,7 +17,7 @@ import {
   PlayerProfile,
   SagaLevelConfig,
   SagaLevelProgress,
-} from './types';
+} from './types.ts';
 
 export type FlightPhysicsConfig = Pick<
   DifficultyConfig,

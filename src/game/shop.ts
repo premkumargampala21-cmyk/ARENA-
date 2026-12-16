@@ -1,10 +1,10 @@
-import { getTotalSagaStars } from './rules';
-import {
+import { getTotalSagaStars } from './rules.ts';
+import type {
   BirdSkinId,
   BirdTrailId,
   PlayerProfile,
   RunCoinReward,
-} from './types';
+} from './types.ts';
 
 export type CosmeticRarity = 'Common' | 'Rare' | 'Epic' | 'Legendary';
 
