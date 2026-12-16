@@ -1,0 +1,227 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --studio-bg: #050c1b;
+    --studio-surface: #0b1730;
+    --studio-surface-alt: #102147;
+    --studio-ink: #f8fafc;
+    --studio-ink-soft: #94a3b8;
+    --studio-gold: #f5b700;
+    --studio-gold-bright: #ffd24c;
+    --studio-sky: #38bdf8;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--studio-bg);
+    color: var(--studio-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-athletic {
+  font-family: "Bricolage Grotesque", "Barlow Condensed", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-score {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* World-Class Royal Midnight Navy Studio Grid Backdrop */
+.neo-dot-grid {
+  background-color: #050c1b;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(30, 64, 175, 0.24) 0%, transparent 64%),
+    radial-gradient(rgba(56, 189, 248, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 22px 22px;
+}
+
+/* AAA Royal Navy & Celestial Gold Studio Surfaces */
+.neo-card {
+  background: linear-gradient(165deg, rgba(16, 33, 71, 0.96) 0%, rgba(10, 22, 48, 0.98) 100%);
+  color: #f8fafc;
+  border: 1.5px solid rgba(245, 183, 0, 0.34);
+  box-shadow:
+    0 14px 32px -10px rgba(0, 0, 0, 0.68),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.neo-card-soft {
+  background-color: rgba(11, 23, 48, 0.92);
+  color: #f8fafc;
+  border: 1.5px solid rgba(56, 189, 248, 0.25);
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.52);
+}
+
+.neo-card-dark {
+  background: linear-gradient(160deg, #0b1938 0%, #060e20 100%);
+  color: #f8fafc;
+  border: 1.5px solid rgba(245, 183, 0, 0.44);
+  box-shadow:
+    0 16px 36px -12px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 rgba(245, 183, 0, 0.16);
+}
+
+.neo-glass {
+  background-color: rgba(7, 17, 38, 0.84);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #f8fafc;
+  border: 1.5px solid rgba(245, 183, 0, 0.36);
+  box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.65);
+}
+
+/* Primary Royal Gold Studio CTA */
+.neo-btn-volt {
+  background: linear-gradient(135deg, #f5b700 0%, #ffd24c 100%);
+  color: #050c1b;
+  border: 1.5px solid #ffe58f;
+  box-shadow:
+    0 4px 0 #9a6500,
+    0 8px 22px -6px rgba(245, 183, 0, 0.45);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+.neo-btn-volt:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow:
+    0 5px 0 #9a6500,
+    0 12px 26px -6px rgba(245, 183, 0, 0.58);
+}
+
+.neo-btn-volt:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #9a6500;
+}
+
+/* Secondary Electric Sky Studio Action */
+.neo-btn-coral {
+  background: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 100%);
+  color: #050c1b;
+  border: 1.5px solid #bae6fd;
+  box-shadow:
+    0 4px 0 #0369a1,
+    0 8px 20px -6px rgba(56, 189, 248, 0.4);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+.neo-btn-coral:hover:not(:disabled) {
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+  box-shadow:
+    0 5px 0 #0369a1,
+    0 10px 24px -6px rgba(56, 189, 248, 0.5);
+}
+
+.neo-btn-coral:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #0369a1;
+}
+
+/* Elevated Royal Navy Surface Button */
+.neo-btn-white {
+  background-color: #102147;
+  color: #f8fafc;
+  border: 1.5px solid rgba(56, 189, 248, 0.32);
+  box-shadow: 0 3px 0 #040915;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.neo-btn-white:hover:not(:disabled) {
+  background-color: #172f63;
+  border-color: rgba(245, 183, 0, 0.55);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 #040915;
+}
+
+.neo-btn-white:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #040915;
+}
+
+.neo-btn-ink {
+  background-color: #071126;
+  color: #ffd24c;
+  border: 1.5px solid rgba(245, 183, 0, 0.42);
+  box-shadow: 0 3px 0 #030712;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.neo-btn-ink:hover:not(:disabled) {
+  background-color: #0f2147;
+  transform: translateY(-1px);
+}
+
+.neo-btn-ink:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.hud-stroke {
+  text-shadow:
+    0 3px 0 rgba(5, 12, 27, 0.95),
+    0 6px 18px rgba(5, 12, 27, 0.55);
+}
+
+/* Deep Royal Navy Studio Panel for Secondary Tool Modals */
+.arcade-card {
+  background: linear-gradient(165deg, #0c1b3b 0%, #060e20 100%);
+  color: #f8fafc;
+  border: 1.5px solid rgba(56, 189, 248, 0.34);
+  box-shadow: 0 18px 42px -12px rgba(0, 0, 0, 0.78);
+}
+
+.arcade-glow-gold {
+  box-shadow: 0 6px 20px -4px rgba(245, 183, 0, 0.45);
+}
+
+.arcade-glow-blue {
+  box-shadow: 0 6px 20px -4px rgba(56, 189, 248, 0.4);
+}
+
+/* Custom slim scrollbar for dark navy surfaces */
+.vsm-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.vsm-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 33, 71, 0.35);
+}
+
+.vsm-scroll::-webkit-scrollbar-thumb {
+  background: rgba(245, 183, 0, 0.35);
+  border-radius: 999px;
+}
+
+.vsm-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 183, 0, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

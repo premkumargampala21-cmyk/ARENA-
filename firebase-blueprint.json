@@ -1,0 +1,277 @@
+{
+  "entities": {
+    "Player": {
+      "title": "Player",
+      "description": "Registered arcade player profile synced across sessions and devices.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 24,
+          "pattern": "^[a-zA-Z0-9 _.-]+$"
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "countryCode": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 8,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "bestScore": {
+          "type": "number"
+        },
+        "bestByDifficulty": {
+          "type": "object"
+        },
+        "totalGames": {
+          "type": "number"
+        },
+        "unlockedLevels": {
+          "type": "array"
+        },
+        "completedLevels": {
+          "type": "array"
+        },
+        "achievementsCount": {
+          "type": "number"
+        },
+        "isModerated": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "photoURL",
+        "countryCode",
+        "bestScore",
+        "bestByDifficulty",
+        "totalGames",
+        "unlockedLevels",
+        "completedLevels",
+        "achievementsCount",
+        "isModerated",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ScoreRecord": {
+      "title": "ScoreRecord",
+      "description": "Immutable validated game run score entry.",
+      "type": "object",
+      "properties": {
+        "scoreId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 24,
+          "pattern": "^[a-zA-Z0-9 _.-]+$"
+        },
+        "score": {
+          "type": "number"
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["easy", "medium", "hard", "extreme"]
+        },
+        "gameMode": {
+          "type": "string",
+          "enum": ["classic", "action", "quiz"]
+        },
+        "durationSeconds": {
+          "type": "number"
+        },
+        "sessionToken": {
+          "type": "string",
+          "minLength": 16,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-\\.]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "scoreId",
+        "uid",
+        "displayName",
+        "score",
+        "difficulty",
+        "gameMode",
+        "durationSeconds",
+        "sessionToken",
+        "createdAt"
+      ]
+    },
+    "LeaderboardEntry": {
+      "title": "LeaderboardEntry",
+      "description": "Publicly visible global arcade leaderboard record per player.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 24,
+          "pattern": "^[a-zA-Z0-9 _.-]+$"
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "bestScore": {
+          "type": "number"
+        },
+        "bestDifficulty": {
+          "type": "string",
+          "enum": ["easy", "medium", "hard", "extreme"]
+        },
+        "bestMode": {
+          "type": "string",
+          "enum": ["classic", "action", "quiz"]
+        },
+        "countryCode": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 8,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "isPublic": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "photoURL",
+        "bestScore",
+        "bestDifficulty",
+        "bestMode",
+        "countryCode",
+        "isPublic",
+        "updatedAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Authorized admin role document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin"]
+        }
+      },
+      "required": ["uid", "role"]
+    },
+    "SiteBranding": {
+      "title": "SiteBranding",
+      "description": "Global admin-managed VSM College branding metadata.",
+      "type": "object",
+      "properties": {
+        "collegeName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "officialLogoURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "campusBgURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "gameLogoURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "collegeName",
+        "officialLogoURL",
+        "campusBgURL",
+        "gameLogoURL",
+        "updatedBy",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/players/{uid}": {
+      "schema": { "$ref": "#/entities/Player" },
+      "description": "Player profiles owned by authenticated UIDs and readable/moderatable by admins."
+    },
+    "/scores/{scoreId}": {
+      "schema": { "$ref": "#/entities/ScoreRecord" },
+      "description": "Immutable server-validated score submissions per run."
+    },
+    "/leaderboard/{uid}": {
+      "schema": { "$ref": "#/entities/LeaderboardEntry" },
+      "description": "Publicly readable live global leaderboard with monotonic best scores."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Trusted admin allowlist documents."
+    },
+    "/siteConfig/{configId}": {
+      "schema": { "$ref": "#/entities/SiteBranding" },
+      "description": "Admin-managed official VSM College branding assets."
+    }
+  }
+}

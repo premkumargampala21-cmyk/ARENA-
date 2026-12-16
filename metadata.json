@@ -1,0 +1,6 @@
+{
+  "name": "VSM FACE FLYER",
+  "description": "Official VSM College Flappy Bird-style face-flying arcade game with circular selfie character scanner, four progressive difficulty levels, achievements, and rankings.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
